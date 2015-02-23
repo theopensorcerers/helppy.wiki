@@ -6,5 +6,5 @@ Print the content of an object in php
 
 Log an object or message to the console
 ```javascript
-console.log(var)
+console.log(var);
 ```
