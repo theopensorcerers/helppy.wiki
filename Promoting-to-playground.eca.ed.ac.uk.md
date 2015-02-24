@@ -1,4 +1,4 @@
-# Open SMB share & copy the Web App
+# Copy the Code
 
 * Open SMB share
 ```
@@ -7,7 +7,7 @@ smb://playground.eca.ed.ac.uk/playground_people
 * Go to your user folder e.g. `s1156107`
 * Copy the content of the web application folder into the `html` folder.
 
-# Configure MySQL Workbench & load dump
+# Copy the Database
 
 * Open workbench
 * Add connection
